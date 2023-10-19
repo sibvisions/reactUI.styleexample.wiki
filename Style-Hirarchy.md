@@ -42,7 +42,7 @@ The themes are used to set the component sizes mostly by changing their paddings
 The color-schemes are used to edit the components backgrounds, text-colors, borders etc. everything which has to do with colors. It overwrites the base's colors.
 
 ## Using your own theme/color-scheme
-How to use your own color-schme/theme can be found [here]
+How to use your own color-schme/theme can be found [here](https://github.com/sibvisions/reactUI.styleexample/wiki/Setting-the-Theme-and-Coloring-Scheme)
 
 Example URL:
 http://localhost:3000/?language=de&appName=vxdemo&colorScheme=dark&theme=basti&design=themeABC&baseUrl=http%3A%2F%2Flocalhost%3A80%2Fservices%2Fmobile/#
