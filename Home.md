@@ -10,7 +10,8 @@ This example uses the reactUI as library to show the different possible styles.
 # Getting Started
 Import the "ReactUI" Component from the reactUI library, in your main file (e.g. App.tsx) render the component and pass properties as you wish.
 
-# [Setting the Theme and Coloring Scheme](https://github.com/sibvisions/reactUI.styleexample/wiki/Setting-the-Theme-and-Coloring-Scheme)
+# Setting the Theme and Coloring Scheme
+[Here is some information](https://github.com/sibvisions/reactUI.styleexample/wiki/Setting-the-Theme-and-Coloring-Scheme) on how to set your own theme and color scheme.
 
 # Showcase
 In the following links there are screenshots which will showcase the already built-in themes and color-schemes which you can choose from.
