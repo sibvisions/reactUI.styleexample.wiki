@@ -5,7 +5,7 @@ This is an example application for [reactUI](https://github.com/sibvisions/react
 This example uses the reactUI as library to show the different possible styles.
 
 # Style Hirarchy
-[Here is some information](./src//readme-files//style-hirarchy/README.md) which will show you how the style hirarchy is set in ReactUI.
+[Here is some information](https://github.com/sibvisions/reactUI.styleexample/wiki/Style-Hirarchy) which will show you how the style hirarchy is set in ReactUI.
 
 # Setting the Theme and Coloring Scheme
 [Here is some information](https://github.com/sibvisions/reactUI.styleexample/wiki/Setting-the-Theme-and-Coloring-Scheme) on how to set your own theme and color scheme.
