@@ -11,6 +11,8 @@ Setting the theme, coloring scheme and design is possible by choosing an existin
   - orange
   - blue
 
+## Setting the Color-Scheme or Theme when using ReactUI as library
+
 ### Using already existing Files
 Per default the "default" color scheme and "basti" theme are being used by the ReactUI, if you want to change it up you can pass the already existing ones as "colorScheme" or "theme" property to the ReactUI component.
 
@@ -37,3 +39,9 @@ It is also possible to set your available Color-Schemes and Themes by adding par
 http://localhost:3000/?language=de&appName=vxdemo&colorScheme=dark&theme=basti&baseUrl=http%3A%2F%2Flocalhost%3A80%2Fservices%2Fmobile/#
 
 In this URL the `colorScheme` and `theme` parameters have been set to the desired values.
+
+## Setting the Color-Scheme or Theme in the mobile.xml
+
+In your `mobile.xml` file of your JVx application you can set the following properties like this:
+`<Mobile.theme>basti</Mobile.theme>`
+`<Mobile.colorScheme>default</Mobile.colorScheme>`
