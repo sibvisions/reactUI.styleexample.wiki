@@ -29,3 +29,11 @@ If you want to replace the default theme and color-scheme pass the colorScheme a
 ```
 
 If you want to add the css files to the head extra. Use the API functions `addCSSToHeadAfter` and `addCSSToHeadBefore` depending on whether you want your files to overwrite the existing css or not. These funtions need the path to the file as parameter.
+
+## Setting the Color-Scheme or Theme via URL
+
+It is also possible to set your available Color-Schemes and Themes by adding parameters to your URL when launching the reactUI here is an Example:
+
+http://localhost:3000/?language=de&appName=vxdemo&colorScheme=dark&theme=basti&baseUrl=http%3A%2F%2Flocalhost%3A80%2Fservices%2Fmobile/#
+
+In this URL the `colorScheme` and `theme` parameters have been set to the desired values.
